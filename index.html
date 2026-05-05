@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>DesigningTheFuture</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2937;
+    }
+
+    header {
+      background-color: #111827;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #1f2937;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background-color: #e5e7eb;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      background-color: #2563eb;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 45px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 32px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: white;
+      width: 280px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #2563eb;
+    }
+
+    .portfolio-box {
+      background-color: white;
+      padding: 25px;
+      margin: 15px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    }
+
+    .contact {
+      background-color: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      padding: 13px 22px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    footer {
+      background-color: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    .cookie-box {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background-color: white;
+      border: 1px solid #ccc;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      z-index: 1000;
+    }
+
+    .cookie-box p {
+      margin-bottom: 15px;
+    }
+
+    .cookie-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>DesigningTheFuture</h1>
+  <p>Grafiske løsninger til moderne virksomheder</p>
+</header>
+
+<nav>
+  <a href="#forside">Forside</a>
+  <a href="#ydelser">Ydelser</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="forside" class="hero">
+  <h1>Vi designer fremtidens visuelle identitet</h1>
+  <p>
+    DesigningTheFuture hjælper virksomheder med logoer, branding,
+    sociale medier og moderne grafiske løsninger.
+  </p>
+  <a href="#kontakt" class="button">Kontakt os</a>
+</section>
+
+<section id="ydelser" class="section">
+  <h2>Vores ydelser</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Logo-design</h3>
+      <p>Vi laver professionelle logoer, der passer til virksomhedens identitet.</p>
+    </div>
+
+    <div class="card">
+      <h3>Branding</h3>
+      <p>Vi hjælper med farver, skrifttyper og en rød tråd i virksomhedens udtryk.</p>
+    </div>
+
+    <div class="card">
+      <h3>Sociale medier</h3>
+      <p>Vi designer opslag, bannere og kampagner til Instagram, Facebook og LinkedIn.</p>
+    </div>
+
+    <div class="card">
+      <h3>Webdesign</h3>
+      <p>Vi laver simple og moderne designs til hjemmesider og digitale platforme.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section">
+  <h2>Portfolio</h2>
+
+  <div class="portfolio-box">
+    <h3>Projekt 1: Logo til café</h3>
+    <p>Vi lavede et simpelt og moderne logo til en ny café.</p>
+  </div>
+
+  <div class="portfolio-box">
+    <h3>Projekt 2: Branding til tøjbrand</h3>
+    <p>Vi lavede farver, skrifttype og designmanual til et mindre tøjbrand.</p>
+  </div>
+
+  <div class="portfolio-box">
+    <h3>Projekt 3: Kampagne til sociale medier</h3>
+    <p>Vi designede opslag og reklamer til en virksomhed på Instagram.</p>
+  </div>
+</section>
+
+<section id="kontakt" class="section">
+  <h2>Kontakt os</h2>
+
+  <div class="contact">
+    <form>
+      <label>Navn</label>
+      <input type="text" placeholder="Skriv dit navn">
+
+      <label>E-mail</label>
+      <input type="email" placeholder="Skriv din e-mail">
+
+      <label>Besked</label>
+      <textarea rows="5" placeholder="Skriv din besked"></textarea>
+
+      <button type="button">Send besked</button>
+    </form>
+
+    <p><strong>E-mail:</strong> kontakt@designingthefuture.dk</p>
+    <p><strong>Telefon:</strong> 12 34 56 78</p>
+    <p><strong>Adresse:</strong> København, Danmark</p>
+  </div>
+</section>
+
+<footer>
+  <p>DesigningTheFuture © 2026</p>
+  <p>Vi bruger cookies til nødvendige funktioner og simpel statistik.</p>
+</footer>
+
+<div class="cookie-box" id="cookieBox">
+  <p>
+    Vi bruger cookies til nødvendige funktioner og statistik.
+    Du kan acceptere eller afvise statistikcookies.
+  </p>
+
+  <div class="cookie-buttons">
+    <button onclick="acceptCookies()">Accepter cookies</button>
+    <button onclick="rejectCookies()">Afvis cookies</button>
+  </div>
+</div>
+
+<script>
+  function acceptCookies() {
+    localStorage.setItem("cookies", "accepteret");
+    document.getElementById("cookieBox").style.display = "none";
+  }
+
+  function rejectCookies() {
+    localStorage.setItem("cookies", "afvist");
+    document.getElementById("cookieBox").style.display = "none";
+  }
+
+  if (localStorage.getItem("cookies")) {
+    document.getElementById("cookieBox").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
